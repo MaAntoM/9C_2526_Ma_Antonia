@@ -1,0 +1,12 @@
+# Code created by Ma Antonia
+# 9C 5-sep-2025
+# age and naming
+age = 14
+name = "Ma Antonia"
+last_name = "Martinez"
+counter = 0
+counter += 1
+print (counter)
+greeting = "Hello, "
+message = (greeting + name)
+print (message)
